@@ -1,0 +1,17 @@
+{
+  "name": "electron-jank-audit",
+  "version": "0.1.0",
+  "description": "Zero-dependency static analyzer for Electron, Code-OSS, and VS Code repositories: flags IPC stream floods, synchronous main-thread SQLite/I/O, and orphan child spawns.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/scanner.mjs",
+  "bin": {
+    "electron-jank-audit": "./bin/electron-jank-audit.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node ./bin/electron-jank-audit.mjs ."
+  }
+}
