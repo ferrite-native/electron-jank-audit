@@ -34,3 +34,8 @@ Teams that want a drop-in native Rust Node-API replacement (`<= 30 Hz` TSFN coal
 ## License
 
 MIT — see [`LICENSE`](./LICENSE).
+
+---
+
+### Direct Engineering & Enterprise Contact
+- **Email:** [lezworks.dev@gmail.com](mailto:alezworks.dev@gmail.com?subject=%5BDetox-IPC%20Inbound%5D%20Engineering%20Inquiry) • **Q&A:** [GitHub Discussions](https://github.com/ferrite-native/detox-ipc-eval/discussions)
