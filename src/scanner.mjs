@@ -27,7 +27,7 @@ const RULES = [
     title: 'Uncoalesced IPC / Webview Stream Sends',
     preset: 'openbot-23031',
     adapter: 'examples/electron-main-coalescer.mjs',
-    fix: 'Cap bursts at <= 30 Hz in Rust TSFN (~93.8% IPC reduction, 3 us p99)',
+    fix: 'Cap bursts at <= 30 Hz in Rust TSFN (97.5% IPC reduction, 28 us push p99, 0.56 ms event-loop lag p99)',
     regex: /\b(webContents\.send|ipcRenderer\.(?:send|invoke)|ipcMain\.emit|\.postMessage)\s*\(/,
   },
   {
@@ -35,7 +35,7 @@ const RULES = [
     title: 'Synchronous Main-Thread SQLite & Disk/Exec Blocking',
     preset: 'openmausbot',
     adapter: 'examples/vscode-exthost-wal-queue.mjs',
-    fix: 'Move SQLite WAL CAS & ledger I/O off libuv (0.24 ms p99, zero SQLITE_BUSY stalls)',
+    fix: 'Move SQLite WAL CAS & ledger I/O off libuv (214x less main-thread blocking, 0.56 ms WAL append p99, zero SQLITE_BUSY stalls)',
     regex: /\b(better-sqlite3|readFileSync|writeFileSync|appendFileSync|readdirSync|statSync|lstatSync|execSync|execFileSync|spawnSync)\b/,
   },
   {
@@ -51,7 +51,7 @@ const RULES = [
     title: 'In-Process Git Worktree / Recursive Workspace Walks',
     preset: 'opencode-68417',
     adapter: 'examples/worktree-multi-agent-bridge.mjs',
-    fix: 'Offload bounded Git worktree & symbol graph scans to native Rust threads (286x faster)',
+    fix: 'Offload bounded Git worktree & symbol graph scans to native Rust threads (205x less main-thread blocking, 0.94 ms event-loop lag p99, 9.11 ms 25-worktree wave p99)',
     regex: /\b(git\s+worktree|simple-git|isomorphic-git|chokidar|fast-glob|globby)\b/,
   },
 ];
