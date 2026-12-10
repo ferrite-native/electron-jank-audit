@@ -3,11 +3,42 @@
   "version": "0.1.0",
   "description": "Zero-dependency static analyzer for Electron, Code-OSS, and VS Code repositories: flags IPC stream floods, synchronous main-thread SQLite/I/O, and orphan child spawns.",
   "license": "MIT",
+  "author": "Alec Barker <alec@ferritenative.com> (https://ferritenative.com)",
+  "homepage": "https://ferritenative.com/audit.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ferrite-native/electron-jank-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ferrite-native/electron-jank-audit/issues"
+  },
+  "keywords": [
+    "electron",
+    "vscode",
+    "vscode-extension",
+    "extension-host",
+    "code-oss",
+    "ipc",
+    "performance",
+    "jank",
+    "event-loop",
+    "sqlite",
+    "better-sqlite3",
+    "static-analysis",
+    "linter",
+    "main-thread"
+  ],
   "type": "module",
   "main": "./src/scanner.mjs",
   "bin": {
     "electron-jank-audit": "./bin/electron-jank-audit.mjs"
   },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
   "engines": {
     "node": ">=18.0.0"
   },
