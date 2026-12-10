@@ -217,7 +217,7 @@ export function runRepoAudit(targetPath, opts = {}) {
   out.push('```bash');
   out.push('npx detox-ipc-bench --preset all');
   out.push('```');
-  out.push('Docs & Drop-In Adapters: https://ferrite-native.github.io/detox-ipc-eval/');
+  out.push('Docs & Drop-In Adapters: https://ferritenative.com/guides.html');
 
   return {
     filesScanned,
